@@ -93,7 +93,7 @@ def insert_signature_table(doc, target_p, full_name_val, date_val, name_label, t
     rows_content = [
         [
             (f"   {full_name_val}   ", True, False),
-            (f"   {full_name_val}   ", True, True),
+            (f"      ", True, True),
             (f"   {date_val}   ", True, False),
         ],
         [
